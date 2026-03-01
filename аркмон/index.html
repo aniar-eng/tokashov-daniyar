@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arctic Monkeys</title>
+    <link rel="stylesheet" href="css/main.css">
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            
+            background: url(https://i.pinimg.com/736x/63/ee/08/63ee0831f75963805f81b7e43a376a64.jpg) 
+                        center/cover no-repeat fixed;
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+           
+        
+
+        .wrapper {
+              min-height: 100vh;
+              display: flex;
+            flex-direction: column;
+        }
+
+        header.container {
+             padding: 20px 40px;
+              display: flex;
+                 justify-content: space-between;
+              align-items: center;
+               background: rgba(0, 0, 0, 0.4);
+             backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        .logo {
+              font-size: 2rem;
+             font-weight: bold;
+              letter-spacing: 2px;
+        }
+
+        nav ul {
+             list-style: none;
+             margin: 0;
+            padding: 0;
+               display: flex;
+            gap: 30px;
+        }
+
+        nav a {
+            color: white;
+              text-decoration: none;
+             font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover,
+        .active a {
+            color: #ff3366; 
+        }
+
+        .hero.container {
+            flex: 1;
+             display: flex;
+               align-items: center;
+             justify-content: space-between;
+             padding: 0 60px;
+       gap: 40px;
+        }
+
+        .hero--info {
+            max-width: 50%;
+              background: rgba(0, 0, 0, 0.65);
+              backdrop-filter: blur(12px);
+               -webkit-backdrop-filter: blur(12px);
+            padding: 50px 60px;
+               border-radius: 20px;
+             box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+              border: 1px solid rgba(255,255,255,0.08);
+        } 
+
+        .hero--info h1 {
+             margin: 0 0 20px;
+              font-size: 4.5rem;
+             letter-spacing: 3px;
+             text-transform: uppercase;
+        }
+
+        .hero--info h2 {
+            margin: 0 0 30px;
+            font-size: 1.4rem;
+            font-weight: normal;
+            opacity: 0.9;
+        }
+
+        .btn {
+            background: #ff3366;
+               color: white;
+                 border: none;
+               padding: 14px 40px;
+             font-size: 1.1rem;
+              border-radius: 50px;
+             cursor: pointer;
+            transition: all 0.3s;
+        }  
+
+        .btn:hover {
+            background: #e02e5a;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(255,51,102,0.4);
+        }
+
+        .hero img {
+            max-width: 45%;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+        }
+
+        @media (max-width: 900px) {
+            .hero.container {
+                flex-direction: column;
+                text-align: center;
+                padding: 40px 20px;
+            }
+            .hero--info {
+                max-width: 100%;
+                padding: 40px 30px;
+            }
+            .hero img {
+                max-width: 80%;
+            }
+        }
+    </style>
+</head>
+<body>
+<div>
+    <div class="wrapper">
+        <header class="container">
+            <span class="logo">Arctic Monkeys</span>
+            <nav>
+                <ul>
+                    <li class="active"><a href="https://ru.wikipedia.org/wiki/Arctic_Monkeys" target="_blank">Википедия</a></li>
+                    <li><a href="https://arcticmonkeys.com/" target="_blank">Ресмми сайт</a></li>
+                    <li><a href="https://en.wikipedia.org/wiki/Arctic_Monkeys_discography" target="_blank">Дискографиясы</a></li>
+                    <li><a href="https://arcticmonkeys.com/" target="_blank">Arctic Monkeys</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="hero container">
+            <div class="hero--info">
+                <h1>Arctic Monkeys</h1>
+                <h2>Британдык рок топ, 2002 жылы курылан Шеффилдте (High Green)</h2>
+                <button class="btn">Толыгырак</button>
+            </div>
+            <audio controls>
+                <source src="https://sefon.pro/api/mp3_download/direct/30838/3vUCAF6tqSNwXtcOmr4v6IpGxBxmsl9ES1yoznbNg94BKlDsITeyCjGcSunB2xrqvxt8RgNmolV1dCUwxaY-1lxxP06wOUMj8_P8cqCWDpyRmCE6Njw1rxPD7Inqq2Ot03hxzXb_IJWUgSW7wbXeux6916nKso4X/" type="audio/mpeg">
+            </audio>
+            <img src="Снимок экрана_26-2-2026_0383_www.bing.com.jpeg"alt="Arctic Monkeys">
+        </div>
+    </div>
+</body>
+</html>

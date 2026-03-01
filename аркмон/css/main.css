@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;   
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    background-image: url(https://i.pinimg.com/736x/1e/b4/5f/1eb45f8e199c3cbe6a638e82cd0241d6.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    color: #ffffff;
+    font-size: 16px;               
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;              
+}
+
+.container{
+    width: 1200px;
+    margin: 0 auto;
+}
+
+header{
+    padding: 50px 0;
+
+}
+header .logo{
+    text-transform: uppercase;
+    font-size: 29px;
+    font-weight: 800;
+}
+header nav{
+   float: right;
+   width: 50%;
+}
+
+header nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+}
+header nav ul li{
+    display: inline-block;
+}
+
+header nav ul li.active::after{
+    content: "";
+    display: block;
+    width: 40px;
+    height: 5px;
+    background: #bd4b00;;
+}
+
+.hero{
+    padding-bottom: 100px;
+    position: relative;
+}
+
+header nav ul li a{
+   color: #eeeeee;
+}
+
+header nav ul li:not(.active):not(.btn) a:hover{
+    border-bottom: 5px solid #bd4b00;
+}
+
+
+header nav ul li.btn a:hover{
+    background: #bd4b00;
+}
+
+.hero--info{
+    width: 530px;
+    padding-top: 70px;
+}
+
+.hero--info h1{
+    color: #f8f8f8;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.hero--info h2{
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.hero--info .btn{
+    background: #ffffff;
+    color: #f72aba;
+    border-radius: 40px;
+    padding: 15px 30px;
+    border: 0;
+    transition: all 500ms ease;
+    font-size: 20px;
+}
+
+.hero--info .btn:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.hero img{
+    position: absolute;
+    top: 50px;
+    right: 0;
+}
